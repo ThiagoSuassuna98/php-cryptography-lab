@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./assets/PHP Cryptography Lab.png"
+    alt="PHP Cryptography Lab - Cryptography and Security Engineering"
+    width="100%"
+  />
+</p>
+
 <div align="center">
 
 # PHP Cryptography Lab
