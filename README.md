@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/PHP Cryptography Lab.jpg"
+    src="./PHP Cryptography Lab.jpg"
     alt="PHP Cryptography Lab - Cryptography and Security Engineering"
     width="100%"
   />
