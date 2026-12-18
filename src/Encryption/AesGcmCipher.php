@@ -1,3 +1,4 @@
+
 <?php
 
 declare(strict_types=1);
@@ -42,7 +43,10 @@ final class AesGcmCipher
             self::TAG_LENGTH
         );
 
-        if ($ciphertext === false || strlen($tag) !== self::TAG_LENGTH) {
+        if (
+            $ciphertext === false ||
+            strlen($tag) !== self::TAG_LENGTH
+        ) {
             throw new RuntimeException(
                 'Encryption operation failed.'
             );
@@ -67,7 +71,10 @@ final class AesGcmCipher
         }
 
         foreach (['nonce', 'ciphertext', 'tag'] as $field) {
-            if (!isset($payload[$field]) || !is_string($payload[$field])) {
+            if (
+                !isset($payload[$field]) ||
+                !is_string($payload[$field])
+            ) {
                 throw new InvalidArgumentException(
                     'Invalid encrypted payload.'
                 );
